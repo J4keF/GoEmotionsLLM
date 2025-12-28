@@ -1,0 +1,81 @@
+                                                    text labels       id  label
+0      My favourite food is anything I didn't have to...   [27]  eebbqej     27
+1      Now if he does off himself, everyone will thin...   [27]  ed00q6i     27
+2                         WHY THE FUCK IS BAYLESS ISOING    [2]  eezlygj      2
+3                            To make her feel threatened   [14]  ed7ypvh     14
+4                                 Dirty Southern Wankers    [3]  ed0bdzj      3
+...                                                  ...    ...      ...    ...
+43405  Added you mate well I’ve just got the bow and ...   [18]  edsb738     18
+43406  Always thought that was funny but is it a refe...    [6]  ee7fdou      6
+43407  What are you talking about? Anything bad that ...    [3]  efgbhks      3
+43408            More like a baptism, with sexy results!   [13]  ed1naf8     13
+43409                                    Enjoy the ride!   [17]  eecwmbq     17
+
+[36308 rows x 4 columns]
+Fine-Tuning Model (Last three layers)
+{'loss': 2.7066, 'grad_norm': 4.137075424194336, 'learning_rate': 9.559471365638768e-06, 'epoch': 0.22026431718061673}
+{'loss': 2.2975, 'grad_norm': 3.5560522079467773, 'learning_rate': 9.118942731277533e-06, 'epoch': 0.44052863436123346}
+{'loss': 2.0564, 'grad_norm': 5.340044975280762, 'learning_rate': 8.6784140969163e-06, 'epoch': 0.6607929515418502}
+{'loss': 1.9303, 'grad_norm': 5.590884208679199, 'learning_rate': 8.237885462555067e-06, 'epoch': 0.8810572687224669}
+{'eval_loss': 1.753353476524353, 'eval_runtime': 4.1821, 'eval_samples_per_second': 1097.534, 'eval_steps_per_second': 17.216, 'epoch': 1.0}
+{'loss': 1.8244, 'grad_norm': 7.124607086181641, 'learning_rate': 7.797356828193832e-06, 'epoch': 1.1013215859030836}
+{'loss': 1.7399, 'grad_norm': 5.483192443847656, 'learning_rate': 7.3568281938326e-06, 'epoch': 1.3215859030837005}
+{'loss': 1.6996, 'grad_norm': 4.809331893920898, 'learning_rate': 6.916299559471367e-06, 'epoch': 1.5418502202643172}
+{'loss': 1.6466, 'grad_norm': 6.208028316497803, 'learning_rate': 6.475770925110133e-06, 'epoch': 1.7621145374449338}
+{'loss': 1.6307, 'grad_norm': 5.156576633453369, 'learning_rate': 6.035242290748899e-06, 'epoch': 1.9823788546255505}
+{'eval_loss': 1.5653009414672852, 'eval_runtime': 4.2268, 'eval_samples_per_second': 1085.924, 'eval_steps_per_second': 17.034, 'epoch': 2.0}
+{'loss': 1.5816, 'grad_norm': 5.245502471923828, 'learning_rate': 5.594713656387666e-06, 'epoch': 2.202643171806167}
+{'loss': 1.5917, 'grad_norm': 4.580021381378174, 'learning_rate': 5.154185022026432e-06, 'epoch': 2.4229074889867843}
+{'loss': 1.5558, 'grad_norm': 9.590093612670898, 'learning_rate': 4.7136563876651984e-06, 'epoch': 2.643171806167401}
+{'loss': 1.5693, 'grad_norm': 8.135171890258789, 'learning_rate': 4.273127753303965e-06, 'epoch': 2.8634361233480177}
+{'eval_loss': 1.4981063604354858, 'eval_runtime': 4.2443, 'eval_samples_per_second': 1081.442, 'eval_steps_per_second': 16.964, 'epoch': 3.0}
+{'loss': 1.5549, 'grad_norm': 6.17583703994751, 'learning_rate': 3.8325991189427315e-06, 'epoch': 3.0837004405286343}
+{'loss': 1.5288, 'grad_norm': 7.457096099853516, 'learning_rate': 3.3920704845814985e-06, 'epoch': 3.303964757709251}
+{'loss': 1.4952, 'grad_norm': 8.41745662689209, 'learning_rate': 2.9515418502202646e-06, 'epoch': 3.5242290748898677}
+{'loss': 1.5, 'grad_norm': 5.007873058319092, 'learning_rate': 2.511013215859031e-06, 'epoch': 3.744493392070485}
+{'loss': 1.4791, 'grad_norm': 6.714402675628662, 'learning_rate': 2.0704845814977977e-06, 'epoch': 3.964757709251101}
+{'eval_loss': 1.4705322980880737, 'eval_runtime': 4.2133, 'eval_samples_per_second': 1089.398, 'eval_steps_per_second': 17.089, 'epoch': 4.0}
+{'loss': 1.4691, 'grad_norm': 8.710770606994629, 'learning_rate': 1.629955947136564e-06, 'epoch': 4.185022026431718}
+{'loss': 1.4427, 'grad_norm': 5.739328861236572, 'learning_rate': 1.1894273127753305e-06, 'epoch': 4.405286343612334}
+{'loss': 1.4949, 'grad_norm': 6.886144638061523, 'learning_rate': 7.48898678414097e-07, 'epoch': 4.6255506607929515}
+{'loss': 1.4873, 'grad_norm': 4.5816473960876465, 'learning_rate': 3.083700440528635e-07, 'epoch': 4.845814977973569}
+{'eval_loss': 1.4633458852767944, 'eval_runtime': 4.181, 'eval_samples_per_second': 1097.814, 'eval_steps_per_second': 17.221, 'epoch': 5.0}
+{'train_runtime': 619.255, 'train_samples_per_second': 293.159, 'train_steps_per_second': 18.328, 'train_loss': 1.687711595711729, 'epoch': 5.0}
+Evaluating Three Layer Fine-Tuned Model
+Classification Layer Fine-Tuned Model Accuracy: 0.5871
+Classification Report for Fine-Tuned Model:
+              precision    recall  f1-score   support
+
+           0       0.59      0.74      0.66       348
+           1       0.74      0.87      0.80       186
+           2       0.40      0.50      0.44       131
+           3       0.24      0.10      0.14       194
+           4       0.62      0.25      0.36       236
+           5       0.58      0.22      0.32        86
+           6       0.39      0.25      0.30        97
+           7       0.44      0.64      0.52       176
+           8       0.64      0.25      0.36        56
+           9       0.25      0.01      0.02        88
+          10       0.44      0.10      0.16       195
+          11       0.51      0.29      0.37        76
+          12       1.00      0.09      0.16        23
+          13       0.78      0.12      0.21        57
+          14       0.70      0.62      0.66        65
+          15       0.87      0.90      0.89       260
+          16       0.00      0.00      0.00         2
+          17       0.55      0.52      0.53        93
+          18       0.67      0.89      0.76       160
+          19       0.00      0.00      0.00        12
+          20       0.54      0.63      0.58       107
+          21       0.00      0.00      0.00         7
+          22       0.00      0.00      0.00        89
+          23       0.00      0.00      0.00         7
+          24       0.57      0.77      0.65        44
+          25       0.38      0.54      0.45       102
+          26       0.38      0.31      0.34        87
+          27       0.60      0.79      0.68      1606
+
+    accuracy                           0.59      4590
+   macro avg       0.46      0.37      0.37      4590
+weighted avg       0.56      0.59      0.54      4590
+

@@ -1,0 +1,172 @@
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: xgboost in /home/2023/jfogel7/.local/lib/python3.12/site-packages (2.1.3)
+Requirement already satisfied: gensim in /home/2023/jfogel7/.local/lib/python3.12/site-packages (4.3.3)
+Requirement already satisfied: datasets in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (2.19.1)
+Requirement already satisfied: wikipedia2vec in /home/2023/jfogel7/.local/lib/python3.12/site-packages (2.0.0)
+Requirement already satisfied: numpy in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from xgboost) (1.26.4)
+Requirement already satisfied: nvidia-nccl-cu12 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from xgboost) (2.19.3)
+Requirement already satisfied: scipy in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from xgboost) (1.13.1)
+Requirement already satisfied: smart-open>=1.8.1 in /home/2023/jfogel7/.local/lib/python3.12/site-packages (from gensim) (7.0.5)
+Requirement already satisfied: filelock in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (3.13.1)
+Requirement already satisfied: pyarrow>=12.0.0 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (16.1.0)
+Requirement already satisfied: dill<0.3.9,>=0.3.0 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (0.3.8)
+Requirement already satisfied: pandas in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (2.2.2)
+Requirement already satisfied: requests>=2.19.0 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (2.32.3)
+Requirement already satisfied: tqdm>=4.62.1 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (4.66.5)
+Requirement already satisfied: xxhash in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (2.0.2)
+Requirement already satisfied: multiprocess in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (0.70.15)
+Requirement already satisfied: fsspec<=2024.3.1,>=2023.1.0 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from fsspec[http]<=2024.3.1,>=2023.1.0->datasets) (2024.3.1)
+Requirement already satisfied: aiohttp in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (3.10.5)
+Requirement already satisfied: huggingface-hub>=0.21.2 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (0.24.6)
+Requirement already satisfied: packaging in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (24.1)
+Requirement already satisfied: pyyaml>=5.1 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from datasets) (6.0.1)
+Requirement already satisfied: click in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from wikipedia2vec) (8.1.7)
+Requirement already satisfied: jieba in /home/2023/jfogel7/.local/lib/python3.12/site-packages (from wikipedia2vec) (0.42.1)
+Requirement already satisfied: joblib in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from wikipedia2vec) (1.4.2)
+Requirement already satisfied: lmdb in /home/2023/jfogel7/.local/lib/python3.12/site-packages (from wikipedia2vec) (1.5.1)
+Requirement already satisfied: marisa-trie in /home/2023/jfogel7/.local/lib/python3.12/site-packages (from wikipedia2vec) (1.2.1)
+Requirement already satisfied: mwparserfromhell in /home/2023/jfogel7/.local/lib/python3.12/site-packages (from wikipedia2vec) (0.6.6)
+Requirement already satisfied: aiohappyeyeballs>=2.3.0 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from aiohttp->datasets) (2.4.0)
+Requirement already satisfied: aiosignal>=1.1.2 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from aiohttp->datasets) (1.2.0)
+Requirement already satisfied: attrs>=17.3.0 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from aiohttp->datasets) (23.1.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from aiohttp->datasets) (1.4.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from aiohttp->datasets) (6.0.4)
+Requirement already satisfied: yarl<2.0,>=1.0 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from aiohttp->datasets) (1.11.0)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from huggingface-hub>=0.21.2->datasets) (4.11.0)
+Requirement already satisfied: charset-normalizer<4,>=2 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from requests>=2.19.0->datasets) (3.3.2)
+Requirement already satisfied: idna<4,>=2.5 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from requests>=2.19.0->datasets) (3.7)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from requests>=2.19.0->datasets) (2.2.2)
+Requirement already satisfied: certifi>=2017.4.17 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from requests>=2.19.0->datasets) (2024.8.30)
+Requirement already satisfied: wrapt in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from smart-open>=1.8.1->gensim) (1.16.0)
+Requirement already satisfied: setuptools in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from marisa-trie->wikipedia2vec) (75.1.0)
+Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from pandas->datasets) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from pandas->datasets) (2024.1)
+Requirement already satisfied: tzdata>=2022.7 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from pandas->datasets) (2023.3)
+Requirement already satisfied: six>=1.5 in /usr/local/env_dirs/fall2024/lib/python3.12/site-packages (from python-dateutil>=2.8.2->pandas->datasets) (1.16.0)
+Loading dataset...
+Loading Wikipedia2Vec model...
+Generating embeddings for train and test datasets...
+Generating document embeddings...
+Document embeddings generated.
+Generating document embeddings...
+Document embeddings generated.
+Training and evaluating RandomForest...
+RandomForest Accuracy: 0.3759, F1 Score: 0.2447
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.49      0.22      0.31       548
+           1       0.56      0.05      0.08       333
+           2       0.29      0.02      0.04       207
+           3       0.50      0.01      0.01       292
+           4       0.12      0.00      0.01       373
+           5       0.12      0.01      0.02       120
+           6       0.00      0.00      0.00       169
+           7       0.17      0.00      0.01       303
+           8       1.00      0.02      0.05        81
+           9       0.67      0.01      0.03       149
+          10       0.00      0.00      0.00       294
+          11       0.00      0.00      0.00       107
+          12       0.00      0.00      0.00        35
+          13       0.14      0.01      0.02        93
+          14       0.00      0.00      0.00        92
+          15       0.62      0.14      0.23       383
+          16       0.00      0.00      0.00         2
+          17       0.38      0.03      0.06       164
+          18       0.73      0.25      0.37       290
+          19       0.00      0.00      0.00        15
+          20       0.50      0.01      0.02       183
+          21       0.00      0.00      0.00         8
+          22       0.00      0.00      0.00       101
+          23       0.00      0.00      0.00        23
+          24       0.50      0.02      0.03        62
+          25       0.29      0.01      0.02       172
+          26       0.11      0.01      0.01       137
+          27       0.36      0.97      0.53      2526
+
+    accuracy                           0.38      7262
+   macro avg       0.27      0.06      0.07      7262
+weighted avg       0.36      0.38      0.24      7262
+
+Plotting confusion matrix for RandomForest...
+Confusion matrix saved to output_graphs/RandomForest_confusion_matrix.png
+Training and evaluating XGBoost...
+XGBoost Accuracy: 0.3883, F1 Score: 0.2836
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.41      0.29      0.34       548
+           1       0.42      0.17      0.24       333
+           2       0.34      0.07      0.11       207
+           3       0.20      0.03      0.05       292
+           4       0.11      0.01      0.02       373
+           5       0.29      0.03      0.06       120
+           6       0.57      0.02      0.05       169
+           7       0.16      0.01      0.02       303
+           8       0.62      0.06      0.11        81
+           9       0.20      0.01      0.03       149
+          10       0.20      0.02      0.03       294
+          11       0.17      0.02      0.03       107
+          12       0.00      0.00      0.00        35
+          13       0.33      0.02      0.04        93
+          14       0.40      0.04      0.08        92
+          15       0.51      0.22      0.31       383
+          16       0.00      0.00      0.00         2
+          17       0.43      0.11      0.17       164
+          18       0.66      0.33      0.44       290
+          19       0.12      0.07      0.09        15
+          20       0.50      0.07      0.12       183
+          21       0.00      0.00      0.00         8
+          22       0.00      0.00      0.00       101
+          23       0.00      0.00      0.00        23
+          24       0.17      0.02      0.03        62
+          25       0.37      0.06      0.11       172
+          26       0.15      0.01      0.03       137
+          27       0.38      0.92      0.54      2526
+
+    accuracy                           0.39      7262
+   macro avg       0.28      0.09      0.11      7262
+weighted avg       0.35      0.39      0.28      7262
+
+Plotting confusion matrix for XGBoost...
+Confusion matrix saved to output_graphs/XGBoost_confusion_matrix.png
+Training and evaluating SoftmaxRegression...
+SoftmaxRegression Accuracy: 0.3864, F1 Score: 0.2860
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.47      0.29      0.36       548
+           1       0.45      0.14      0.21       333
+           2       0.36      0.10      0.16       207
+           3       0.20      0.02      0.03       292
+           4       0.25      0.01      0.01       373
+           5       0.15      0.03      0.05       120
+           6       0.21      0.02      0.03       169
+           7       0.17      0.01      0.01       303
+           8       0.26      0.07      0.12        81
+           9       0.13      0.01      0.02       149
+          10       0.23      0.02      0.03       294
+          11       0.33      0.07      0.12       107
+          12       0.00      0.00      0.00        35
+          13       0.23      0.03      0.06        93
+          14       0.30      0.08      0.12        92
+          15       0.53      0.30      0.39       383
+          16       0.00      0.00      0.00         2
+          17       0.43      0.12      0.19       164
+          18       0.53      0.31      0.39       290
+          19       0.25      0.07      0.11        15
+          20       0.37      0.09      0.14       183
+          21       0.00      0.00      0.00         8
+          22       0.00      0.00      0.00       101
+          23       0.00      0.00      0.00        23
+          24       0.33      0.06      0.11        62
+          25       0.24      0.06      0.10       172
+          26       0.33      0.02      0.04       137
+          27       0.38      0.90      0.53      2526
+
+    accuracy                           0.39      7262
+   macro avg       0.26      0.10      0.12      7262
+weighted avg       0.34      0.39      0.29      7262
+
+Plotting confusion matrix for SoftmaxRegression...
+Confusion matrix saved to output_graphs/SoftmaxRegression_confusion_matrix.png
